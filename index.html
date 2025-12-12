@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Car</title>
+  <!-- style-sheet -->
+  <link rel="stylesheet" href="./style.css">
+  <!-- google font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amarna:ital,wght@0,100..700;1,100..700&family=Archivo+Black&family=Arimo:ital,wght@0,400..700;1,400..700&family=Bebas+Neue&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Bungee&family=Caveat:wght@400..700&family=Chela+One&family=Dancing+Script:wght@400..700&family=Epunda+Slab:ital,wght@0,300..900;1,300..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Jost:ital,wght@0,100..900;1,100..900&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Lobster&family=Lora:ital,wght@0,400..700;1,400..700&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Momo+Trust+Display&family=Mrs+Sheppards&family=Pacifico&family=Roboto+Slab:wght@100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Science+Gothic:wght@100..900&display=swap"
+    rel="stylesheet">
+
+
+</head>
+
+<body>
+
+  <video autoplay muted loop class="bg-video">
+    <source src="https://cdn.pixabay.com/video/2019/06/13/24388-342401480_tiny.mp4" type="video/mp4">
+  </video>
+
+  <section id="main">
+    <h1>MotoHub</h1>
+    <div class="row">
+
+      <div class="col">
+        <h2>Enter Details</h2><br>
+        <label for="brand"> Brand</label><br><br>
+        <input type="text" placeholder="Car Brand" id="brand"><br>
+        <label for="price">Prize</label><br><br>
+        <input type="number" placeholder="Prize" id="price"><br>
+        <label for="key">Key</label><br><br>
+        <input type="text" placeholder="Key" id="key"><br>
+
+        <div class="but">
+          <button onclick="store()">Store Records</button>
+          <button onclick="reset()">Reset</button>
+        </div>
+
+      </div>
+
+      <div class=" col">
+        <h2>Enter Key To Retrive Item</h2><br>
+        <label for="key">Key</label><br><br>
+        <input type="text" placeholder="Key" id="retrivekey"><br><br><br><br><br><br><br><br>
+        <div class="but">
+          <button onclick="retrive()">Retrive Records</button>
+        </div>
+
+      </div>
+
+      <div class="col">
+        <h2>Enter Key To Delete Item</h2><br>
+        <label for="key">Key</label><br><br>
+        <input type="text" placeholder="Key" id="removekey"><br><br><br><br><br><br><br><br>
+        <div class="but">
+          <button onclick="remove()">Remove Records</button>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="clearRecords">
+      <button onclick="deleteall()">Clear All Records</button>
+    </div>
+  </section>
+
+
+</body>
+
+
+<script src="./script.js"></script>
+
+
+</html>
